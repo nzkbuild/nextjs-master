@@ -1,0 +1,5 @@
+interface:
+  display_name: "Next.js Codex Master"
+  short_description: "Build, audit, modernize, and teach production-grade Next.js apps."
+  icon: "code"
+  brand_color: "#000000"
